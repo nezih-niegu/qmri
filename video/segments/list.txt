@@ -1,0 +1,7 @@
+file '00_title.mp4'
+file '01_spin.mp4'
+file '02_axon_mri.mp4'
+file '03_ghz.mp4'
+file '04_terminals.mp4'
+file '05_brain.mp4'
+file '06_close.mp4'
